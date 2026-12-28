@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="228" viewBox="0 0 730 228" fill="none">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1, end) infinite; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    
+  </style>
+  <rect x="0.75" y="0.75" width="728.5" height="226.5" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  
+  <clipPath id="cardClip-dark">
+    <rect x="1" y="1" width="728" height="226" rx="17"/>
+  </clipPath>
+  <g clip-path="url(#cardClip-dark)">
+    <rect x="448" y="0" width="282" height="228" fill="#161B22" opacity="0.55"/>
+    
+  <g transform="translate(0, 0)" opacity="0.78">
+    <polygon points="502,58 606,18 708,58 604,98" stroke="#9FB3C8" stroke-width="1.2" fill="#161B22" fill-opacity="0.35"/>
+    <polyline points="502,58 502,74 604,114 708,74 708,58" stroke="#9FB3C8" stroke-width="1.0" fill="none"/>
+    <line x1="604" y1="98" x2="604" y2="114" stroke="#9FB3C8" stroke-width="1.0"/>
+  </g>
+  <g transform="translate(0, 26)" opacity="0.56">
+    <polygon points="502,58 606,18 708,58 604,98" stroke="#9FB3C8" stroke-width="1.2" fill="#161B22" fill-opacity="0.35"/>
+    <polyline points="502,58 502,74 604,114 708,74 708,58" stroke="#9FB3C8" stroke-width="1.0" fill="none"/>
+    <line x1="604" y1="98" x2="604" y2="114" stroke="#9FB3C8" stroke-width="1.0"/>
+  </g>
+  <g transform="translate(0, 52)" opacity="0.36">
+    <polygon points="502,58 606,18 708,58 604,98" stroke="#9FB3C8" stroke-width="1.2" fill="#161B22" fill-opacity="0.35"/>
+    <polyline points="502,58 502,74 604,114 708,74 708,58" stroke="#9FB3C8" stroke-width="1.0" fill="none"/>
+    <line x1="604" y1="98" x2="604" y2="114" stroke="#9FB3C8" stroke-width="1.0"/>
+  </g>
+  <g transform="translate(0, 78)" opacity="0.22">
+    <polygon points="502,58 606,18 708,58 604,98" stroke="#9FB3C8" stroke-width="1.2" fill="#161B22" fill-opacity="0.35"/>
+    <polyline points="502,58 502,74 604,114 708,74 708,58" stroke="#9FB3C8" stroke-width="1.0" fill="none"/>
+    <line x1="604" y1="98" x2="604" y2="114" stroke="#9FB3C8" stroke-width="1.0"/>
+  </g>
+    <!-- Subtle blue optical refraction curves -->
+    <path d="M558 68 C584 48, 616 112, 650 76" stroke="#58A6FF" stroke-width="1.2" fill="none" opacity="0.65"/>
+    <path d="M548 92 C580 66, 618 134, 656 98" stroke="#58A6FF" stroke-width="1.1" fill="none" opacity="0.48"/>
+    <path d="M540 118 C578 90, 622 158, 662 122" stroke="#58A6FF" stroke-width="1.0" fill="none" opacity="0.32"/>
+    <!-- Left-edge ruler ticks echoing etched glass face -->
+    <line x1="518" y1="62" x2="526" y2="65" stroke="#9FB3C8" stroke-width="1" opacity="0.5"/>
+    <line x1="534" y1="68" x2="542" y2="71" stroke="#9FB3C8" stroke-width="1" opacity="0.5"/>
+    <line x1="550" y1="74" x2="558" y2="77" stroke="#9FB3C8" stroke-width="1" opacity="0.5"/>
+    <line x1="566" y1="80" x2="574" y2="83" stroke="#9FB3C8" stroke-width="1" opacity="0.5"/>
+    <line x1="582" y1="86" x2="590" y2="89" stroke="#9FB3C8" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- Subtle vertical divider -->
+  <line x1="448" y1="24" x2="448" y2="204" stroke="#262C36" stroke-width="1"/>
+
+  <!-- Left editorial content -->
+  <circle cx="38" cy="59" r="6" fill="#E05A2B"/>
+  <text class="sans" x="54" y="67" font-size="25" font-weight="700" fill="#F0F6FC">yooeyou.com</text>
+
+  <text class="sans" x="32" y="106" font-size="14.5" fill="#8B949E">4K Cycles optical glass &amp; interactive WebGL lab</text>
+  <text class="sans" x="32" y="130" font-size="14.5" fill="#8B949E">Engineering notes, AI workflows &amp; tools on X</text>
+
+  <line x1="32" y1="164" x2="412" y2="164" stroke="#262C36" stroke-width="1"/>
+  <text class="mono" x="32" y="191" font-size="12.5" font-weight="600" fill="#E05A2B">OPEN LAB &#8599;</text>
+  <text class="mono" x="134" y="191" font-size="12.5" fill="#6E7681">&#183;  @yooeyou</text>
+
+</svg>

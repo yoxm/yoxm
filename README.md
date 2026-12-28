@@ -1,17 +1,35 @@
-<img alt="yoxm — Beijing · Local-first browser tools & backend systems" src="./assets/banner.jpg" width="100%">
+<a href="https://yooeyou.com">
+  <img alt="yoxm — Beijing · Local-first browser tools &amp; backend systems" src="./assets/banner.png" width="100%">
+</a>
 
-Software engineer in Beijing. Writing code at work, and tinkering with small offline-first browser tools (zero login, zero server upload), AI workflows, and graphics on the side.
+<p align="center">
+  <samp>
+    <a href="https://yooeyou.com">yooeyou.com</a> &nbsp;·&nbsp;
+    <a href="https://x.com/yooeyou">x / @yooeyou</a> &nbsp;·&nbsp;
+    <a href="https://github.com/yoxm/mac-init">mac-init</a> &nbsp;·&nbsp;
+    beijing
+  </samp>
+</p>
 
-### Offline Browser Tools
+<p align="center">
+  Writing code in Beijing. Tinkering with zero-login offline browser tools, AI workflows, and graphics on the side.
+</p>
 
-| Project | What it does | Demo |
-| --- | --- | --- |
-| [`local-doc-migrator`](https://github.com/yoxm/local-doc-migrator) | Offline DOCX / Notion / ODT to Markdown migrator + 10-year SaaS rent audit (`connect-src 'none'`) | [Live](https://yoxm.github.io/local-doc-migrator/) |
-| [`browser-fingerprint-auditor`](https://github.com/yoxm/browser-fingerprint-auditor) | Client-side browser entropy and fingerprint auditor (`connect-src 'none'`) | [Live](https://yoxm.github.io/browser-fingerprint-auditor/) |
-| [`local-pdf-studio`](https://github.com/yoxm/local-pdf-studio) | Offline PDF toolkit (merge, split, rotate, strip metadata) with a live zero-bytes network monitor | [Live](https://yoxm.github.io/local-pdf-studio/) |
+<p align="center">
+  <a href="https://yoxm.github.io/local-doc-migrator/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-doc-migrator-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-doc-migrator-light.svg"><img alt="local-doc-migrator — Offline DOCX, Notion &amp; ODT to Markdown" src="./assets/card-doc-migrator-light.svg" width="270"></picture></a>&nbsp;
+  <a href="https://yoxm.github.io/browser-fingerprint-auditor/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fingerprint-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fingerprint-light.svg"><img alt="browser-fingerprint-auditor — Client-side browser entropy auditor" src="./assets/card-fingerprint-light.svg" width="270"></picture></a>&nbsp;
+  <a href="https://yoxm.github.io/local-pdf-studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pdf-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-pdf-studio-light.svg"><img alt="local-pdf-studio — Offline PDF merge, split, rotate &amp; metadata scrubber" src="./assets/card-pdf-studio-light.svg" width="270"></picture></a>
+</p>
 
-### Elsewhere
+<p align="center">
+  <a href="https://github.com/yoxm/mac-init"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-terminal-light.svg"><img alt="mac-init — Apple Silicon dev environment setup" src="./assets/card-terminal-light.svg" width="410"></picture></a>&nbsp;
+  <a href="https://yooeyou.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sandbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sandbox-light.svg"><img alt="yooeyou.com — Optical glass lab &amp; writing" src="./assets/card-sandbox-light.svg" width="410"></picture></a>
+</p>
 
-- [`mac-init`](https://github.com/yoxm/mac-init) — Apple Silicon macOS dev environment setup (Brewfile, Zsh, Ghostty, Starship)
-- Website: [yooeyou.com](https://yooeyou.com)
-- X: [@yooeyou](https://x.com/yooeyou)
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/signature-light.svg">
+    <img alt="yooe." src="./assets/signature-light.svg" width="104">
+  </picture>
+</p>

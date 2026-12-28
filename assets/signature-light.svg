@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="46" viewBox="0 0 180 46" fill="none">
+  <g stroke="#1F2328" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- y -->
+    <path d="M22 14 C25 22, 29 27, 35 27 C40 27, 45 21, 48 13 C44 26, 39 36, 32 40 C26 43, 21 40, 22 35 C23 31, 31 28, 42 25"/>
+    <!-- o -->
+    <path d="M62 21 C57 21, 53 26, 54 31 C55 36, 61 36, 66 32 C70 29, 71 22, 66 20 C62 19, 59 22, 60 25"/>
+    <!-- o -->
+    <path d="M88 21 C83 21, 79 26, 80 31 C81 36, 87 36, 92 32 C96 29, 97 22, 92 20 C88 19, 85 22, 86 25"/>
+    <!-- e -->
+    <path d="M107 27 C114 27, 121 24, 121 20 C121 17, 117 16, 113 18 C107 21, 106 30, 112 34 C117 37, 124 34, 129 29"/>
+  </g>
+  <!-- Signature brick-orange period dot -->
+  <circle cx="141" cy="32" r="3.4" fill="#E05A2B"/>
+</svg>
