@@ -10,9 +10,9 @@ Software engineer in Beijing. Writing code at work, and tinkering with small off
 
 | Project | What it does | Demo |
 | --- | --- | --- |
-| [`local-doc-migrator`](https://github.com/yoxm/local-doc-migrator) | Offline DOCX / Notion / ODT to Markdown migrator + 10-year SaaS rent audit (`connect-src 'none'`) | [Try live](https://yoxm.github.io/local-doc-migrator/) |
-| [`browser-fingerprint-auditor`](https://github.com/yoxm/browser-fingerprint-auditor) | Client-side browser entropy and fingerprint auditor (`connect-src 'none'`) | [Try live](https://yoxm.github.io/browser-fingerprint-auditor/) |
-| [`local-pdf-studio`](https://github.com/yoxm/local-pdf-studio) | Offline PDF toolkit (merge, split, rotate, strip metadata) with a live zero-bytes network monitor | [Try live](https://yoxm.github.io/local-pdf-studio/) |
+| [`local-doc-migrator`](https://github.com/yoxm/local-doc-migrator) | Offline DOCX / Notion / ODT to Markdown migrator + 10-year SaaS rent audit (`connect-src 'none'`) | [Live](https://yoxm.github.io/local-doc-migrator/) |
+| [`browser-fingerprint-auditor`](https://github.com/yoxm/browser-fingerprint-auditor) | Client-side browser entropy and fingerprint auditor (`connect-src 'none'`) | [Live](https://yoxm.github.io/browser-fingerprint-auditor/) |
+| [`local-pdf-studio`](https://github.com/yoxm/local-pdf-studio) | Offline PDF toolkit (merge, split, rotate, strip metadata) with a live zero-bytes network monitor | [Live](https://yoxm.github.io/local-pdf-studio/) |
 
 ### Elsewhere
 
