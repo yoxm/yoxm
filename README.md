@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="yoxm — Beijing · Local-first browser tools & backend systems" src="./assets/header-light.svg" width="100%">
-</picture>
+<img alt="yoxm — Beijing · Local-first browser tools & backend systems" src="./assets/banner.jpg" width="100%">
 
 Software engineer in Beijing. Writing code at work, and tinkering with small offline-first browser tools (zero login, zero server upload), AI workflows, and graphics on the side.
 
