@@ -1,18 +1,17 @@
 <a href="https://yooeyou.com">
-  <img alt="yoxm — Beijing · Local-first browser tools &amp; backend systems" src="./assets/banner.png" width="100%">
+  <img alt="yoxm — Local-first browser tools &amp; backend systems" src="./assets/banner.png" width="100%">
 </a>
 
 <p align="center">
   <samp>
     <a href="https://yooeyou.com">yooeyou.com</a> &nbsp;·&nbsp;
     <a href="https://x.com/yooeyou">x / @yooeyou</a> &nbsp;·&nbsp;
-    <a href="https://github.com/yoxm/mac-init">mac-init</a> &nbsp;·&nbsp;
-    beijing
+    <a href="https://github.com/yoxm/mac-init">mac-init</a>
   </samp>
 </p>
 
 <p align="center">
-  Writing code in Beijing. Tinkering with zero-login offline browser tools, AI workflows, and graphics on the side.
+  Writing code. Tinkering with zero-login offline browser tools, AI workflows, and graphics on the side.
 </p>
 
 <p align="center">

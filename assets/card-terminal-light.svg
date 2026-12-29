@@ -23,12 +23,12 @@
   <circle cx="24" cy="20" r="5" fill="#D0D7DE"/>
   <circle cx="42" cy="20" r="5" fill="#D0D7DE"/>
   <circle cx="60" cy="20" r="5" fill="#D0D7DE"/>
-  <text class="mono" x="365" y="24" font-size="12" fill="#6E7781" text-anchor="middle">zsh &#8212; yoxm@beijing</text>
+  <text class="mono" x="365" y="24" font-size="12" fill="#6E7781" text-anchor="middle">zsh &#8212; yoxm@mac</text>
 
   <!-- Line 1 -->
   <text class="mono" x="28" y="74" font-size="14" font-weight="700" fill="#E05A2B">$</text>
   <text class="mono" x="48" y="74" font-size="14" fill="#1F2328">whoami</text>
-  <text class="mono" x="48" y="96" font-size="13.5" fill="#59636E">yoxm &#8212; engineer in beijing &#183; local-first tools</text>
+  <text class="mono" x="48" y="96" font-size="13.5" fill="#59636E">yoxm &#8212; software engineer &#183; local-first tools</text>
 
   <!-- Line 2 -->
   <text class="mono" x="28" y="128" font-size="14" font-weight="700" fill="#E05A2B">$</text>
